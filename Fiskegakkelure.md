@@ -1,0 +1,1 @@
+Gakkelure i nesen
